@@ -21,6 +21,9 @@ This project is a Retrieval-Augmented Generation (RAG) based AI Assistant.
 - REST API
 - Swagger Documentation
 
+## Use the Online Retail dataset:
+https://archive.ics.uci.edu/dataset/352/online+retail
+
 ## Run Project
 
 ```bash
